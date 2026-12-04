@@ -1,5 +1,9 @@
 # Hi there 👋
 
+I am a cryptography and blockchain research engineer, with deep interest in Ethereum, Zcash, ZK Technology, Privacy via cryptography, and PQC. 
+Most of my engineering and public research works are open-source contributions (see below). 
+Other research works are confidential to the companies I have worked for. 
+
 <!--
 **aryaethn/aryaethn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -47,6 +51,7 @@ Here are some ideas to get you started:
 
 ### Projects and PoCs
 
+- [soundcalc Studio: A browser workbench for the Ethereum Foundation's soundcalc](https://github.com/aryaethn/soundcalc-studio)
 - [zkBacktest: Succinct zero-knowledge proofs of trading-strategy backtests](https://github.com/aryaethn/zkBacktest)
 - [Privacy Preserving Account Recovery (PPAR)](https://github.com/aryaethn/Privacy-Preserving-Account-Recovery)
 - [Ashlar: an AO hash from an R1CS-optimal squaring degree engine](https://github.com/aryaethn/ashlar)
@@ -80,7 +85,7 @@ Here are some ideas to get you started:
 
 --- 
 
-## Previous jobs' public work
+## 👨🏻‍💻 Previous jobs' public work
 
 - Rango Exchange: [Dune profile](https://dune.com/rango_exchange) (DuneSQL, SQL), [Learn under Arya .ETH](https://rango.exchange/learn)
 
