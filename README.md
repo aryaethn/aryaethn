@@ -52,6 +52,7 @@ Here are some ideas to get you started:
 ### Projects and PoCs
 
 - [soundcalc Studio: A browser workbench for the Ethereum Foundation's soundcalc](https://github.com/aryaethn/soundcalc-studio)
+- [EZKL ERC: Check one zkML proof against four ERCs.](https://github.com/aryaethn/ezkl-erc-zkml)
 - [zkBacktest: Succinct zero-knowledge proofs of trading-strategy backtests](https://github.com/aryaethn/zkBacktest)
 - [Privacy Preserving Account Recovery (PPAR)](https://github.com/aryaethn/Privacy-Preserving-Account-Recovery)
 - [Ashlar: an AO hash from an R1CS-optimal squaring degree engine](https://github.com/aryaethn/ashlar)
