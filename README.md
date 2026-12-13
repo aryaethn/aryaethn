@@ -61,9 +61,13 @@ Here are some ideas to get you started:
 
 ### Ethereum-Related Researches
 
-- [A Post-Quantum VRF for Ethereum](https://ethresear.ch/t/randao-breaks-at-l-a-post-quantum-vrf-for-ethereum/24906)
-- [Reveal Optionality in Encrypted Mempools](https://ethresear.ch/t/reveal-optionality-in-encrypted-mempools-how-big-is-the-sender-s-free-option-and-a-post-quantum-way-to-remove-it/26169)
+- [What the realized order reveals: ordering leakage in encrypted mempools](https://ethresear.ch/t/what-the-realized-order-reveals-ordering-leakage-in-encrypted-mempools/26419)
+- [Post-quantum soundness of leanVM: a 58-bit bound in a two-oracle QROM, and what is still open](https://ethresear.ch/t/post-quantum-soundness-of-leanvm-a-58-bit-bound-in-a-two-oracle-qrom-and-what-is-still-open/26382)
 - [Folding vs. Full-verifier Recursions for PQ Signature Aggregation](https://ethresear.ch/t/folding-vs-full-verifier-recursion-for-pq-signature-aggregation-in-leanvm-measurements-and-negative-results/26227)
+- [Reveal Optionality in Encrypted Mempools](https://ethresear.ch/t/reveal-optionality-in-encrypted-mempools-how-big-is-the-sender-s-free-option-and-a-post-quantum-way-to-remove-it/26169)
+- [A Post-Quantum VRF for Ethereum](https://ethresear.ch/t/randao-breaks-at-l-a-post-quantum-vrf-for-ethereum/24906)
+
+
 
 
 ### Other Researches
